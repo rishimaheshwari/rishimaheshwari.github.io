@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "ticker": "SOXL",
+      "max_new_combo_contracts": 10.0,
+      "calls_at_assignment_basis": 20,
+      "checked_strike_rungs": 9,
+      "checked_basis_days": 105
+    },
+    {
+      "ticker": "TQQQ",
+      "max_new_combo_contracts": 10.0,
+      "calls_at_assignment_basis": 40,
+      "checked_strike_rungs": 4,
+      "checked_basis_days": 105
+    }
+  ],
+  "fresh_account_start": "2026-06-30",
+  "embedded_tables": 6,
+  "embedded_rows": 516,
+  "assignment_lot_reconciliation": "passed",
+  "browser_checks": {
+    "desktop": "passed",
+    "mobile": "passed",
+    "tables": 6,
+    "chart_hover": "passed",
+    "june_30_filter": "passed",
+    "javascript_errors": []
+  },
+  "monthly_compounding": "passed"
+}
