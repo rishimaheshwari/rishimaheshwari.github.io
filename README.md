@@ -14,3 +14,12 @@ Premiums use a retrospectively calibrated approximation, not reconstructed execu
 historical quotes. The report documents synthetic listings and other limitations.
 
 GitHub Pages serves the main branch root. `.nojekyll` preserves static assets.
+
+## TQQQ
+
+Published at https://rishimaheshwari.github.io/tqqq-backtest/.
+
+Approximate monthly screenshot IV, a TQQQ-specific one-date ORATS calibration,
+yield-driven strikes without a 50%-spot preference, and the same portfolio rules.
+34 starting-date accounts plus five inception sensitivity scenarios.
+Raw vendor quotes and input snapshots are not published.

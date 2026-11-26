@@ -1,0 +1,60 @@
+{
+  "coefficients": [
+    0.11729128981107606,
+    0.33955485539928865,
+    0.03985478434408062
+  ],
+  "usable_quotes": 210,
+  "hurdle_dte_quotes": 102,
+  "quote_date": "2024-01-03",
+  "base_iv": 0.44403765690376573,
+  "base_iv_date": "2023-12-31",
+  "scores": [
+    {
+      "scope": "All 2\u201345 DTE",
+      "model": "flat_mid",
+      "quotes": 210,
+      "mean_absolute_dollar_error": 0.1539808302363807,
+      "median_absolute_percentage_error": 0.1576513990908862
+    },
+    {
+      "scope": "All 2\u201345 DTE",
+      "model": "fitted_mid",
+      "quotes": 210,
+      "mean_absolute_dollar_error": 0.09465965546576612,
+      "median_absolute_percentage_error": 0.15211071478250118
+    },
+    {
+      "scope": "All 2\u201345 DTE",
+      "model": "heldout_expiry_mid",
+      "quotes": 210,
+      "mean_absolute_dollar_error": 0.10045758957840846,
+      "median_absolute_percentage_error": 0.1607917018406133
+    },
+    {
+      "scope": "25\u201345 DTE",
+      "model": "flat_mid",
+      "quotes": 102,
+      "mean_absolute_dollar_error": 0.20216013990147488,
+      "median_absolute_percentage_error": 0.08806992591303134
+    },
+    {
+      "scope": "25\u201345 DTE",
+      "model": "fitted_mid",
+      "quotes": 102,
+      "mean_absolute_dollar_error": 0.11246091720004664,
+      "median_absolute_percentage_error": 0.12333960581124434
+    },
+    {
+      "scope": "25\u201345 DTE",
+      "model": "heldout_expiry_mid",
+      "quotes": 102,
+      "mean_absolute_dollar_error": 0.11453911278087757,
+      "median_absolute_percentage_error": 0.11839857345774392
+    }
+  ],
+  "source_url": "https://s3.amazonaws.com/assets.orats.com/ORATS_SMV_Strikes_20240103.zip",
+  "formula": "IV = previous chart IV \u00d7 exp(a + b\u00d70.75\u00d7tanh(log(S/K)/0.75) + c\u00d7log(30/clamp(DTE,2,45)))",
+  "fit_method": "Same constrained robust log-IV regression used for SOXL, fitted to TQQQ quotes; equal expiry/type weight and shrinkage",
+  "limitation": "Only one historical quote date. Leave-one-expiry-out checks reuse that date and do not establish out-of-time accuracy. Intercept can absorb stale monthly IV. Retrospective use of this fit before 2024 includes future calibration knowledge."
+}

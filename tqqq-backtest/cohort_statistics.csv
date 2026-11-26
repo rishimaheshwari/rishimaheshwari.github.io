@@ -1,0 +1,2 @@
+strategy,calendar_starts,starts_at_least_one_year,median_cagr,min_cagr,min_cagr_start,max_cagr,max_cagr_start,median_max_drawdown,worst_max_drawdown,worst_drawdown_start,median_ending_value,ending_losses,beats_cash
+strict,33,31,0.20101144897951362,0.05929000941000662,2025-07-01,0.23367457295558114,2022-07-01,-0.574952127213983,-0.7479430649120793,2022-01-03,5423949.1898161955,0,31
