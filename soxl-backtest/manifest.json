@@ -1,0 +1,428 @@
+{
+  "settings": {
+    "initial_cash": 1000000,
+    "batch_contracts": 10,
+    "put_delta": null,
+    "strike_step": 0.5,
+    "target_dte": 32,
+    "vol_window": 60,
+    "vol_min_observations": 20,
+    "initial_vol": 0.8,
+    "iv_multiplier": 1.0,
+    "volatility_column": "pricing_vol",
+    "commission_per_contract": 0.65,
+    "premium_haircut": 0.05,
+    "minimum_premium": 0.01,
+    "trade_start_index": 0,
+    "earn_interest": true,
+    "monthly_yield_min": 0.015,
+    "monthly_yield_max": 0.02,
+    "hurdle_min_dte": 25,
+    "hurdle_max_dte": 45,
+    "strict_yield_floor": true,
+    "put_selection": "yield_collateral",
+    "call_yield_hurdle": false,
+    "surface_coefficients": [
+      0.05392505413079611,
+      0.2979436687765362,
+      -0.0020493950723918775
+    ],
+    "surface_strength": 1.0,
+    "put_target_spot_ratio": 0.5,
+    "haircut_time_value_only": true,
+    "put_strike_spacing": 0.1
+  },
+  "source_sha256": {
+    "prices": "758ac71eb69992afd215c90f4e0b9ecc96ab76950160ccb790a7b2fe010a456b",
+    "rates": "22e4a40be4ba15873b459b95af80bb8d3546767421ad6a105302be4326a82b2a",
+    "iv": "8e0a5c2b4b4adde43fd9ad274be0a475a06b2e38da217d6e4dda76ef54e655de"
+  },
+  "calibration": {
+    "coefficients": {
+      "intercept": 0.05392505413079611,
+      "skew": 0.2979436687765362,
+      "term": -0.0020493950723918775
+    },
+    "formula": "sigma = lagged_IV30 * exp(strength * (intercept + skew * 0.75*tanh(log(S/K)/0.75) + term * log(30/clamp(DTE,2,45))))",
+    "fitted_to": "Midpoint-implied volatility / same-day IV30; lagged Treasury rate; zero dividends",
+    "date_balanced": true,
+    "usable_quotes": 225,
+    "quote_dates": [
+      "2024-01-03",
+      "2026-07-06",
+      "2026-07-27",
+      "2026-09-28",
+      "2026-10-05",
+      "2026-11-23",
+      "2026-11-25"
+    ],
+    "estimator": {
+      "method": "Box-constrained ridge with Huber IRLS",
+      "iterations": 12,
+      "huber_log_iv_cutoff": 0.1,
+      "ridge_penalties": [
+        0.01,
+        0.02,
+        0.02
+      ],
+      "coefficient_bounds": [
+        [
+          -0.2,
+          0.2
+        ],
+        [
+          0.0,
+          0.7
+        ],
+        [
+          -0.15,
+          0.2
+        ]
+      ]
+    },
+    "quotes_25_45_dte": 98,
+    "source_sha256": {
+      "soxl_iv_research/orats_soxl_20240103_sample.csv": "8f68cad172f03b7ec13b89096ea4cf8aced5bd820e3166fc587c4a65303c97f1",
+      "soxl_marketchameleon_history/OptionChain_SOXL 27-Nov-26_20261125.csv": "9045fecdfdacd1bddee0d09c402d33aa8f0d1fac61b7b328674d0244f6e22677",
+      "soxl_quote_audit/quote_comparisons.csv": "61b1c3ea4b0a82168d6258bb93ae4c95fedc87d2fd65455c2ff715e298d39707",
+      "soxl_yield_backtest_unrestricted_calls/inputs/HistoricalIV_SOXL.csv": "8e0a5c2b4b4adde43fd9ad274be0a475a06b2e38da217d6e4dda76ef54e655de",
+      "soxl_yield_backtest_unrestricted_calls/inputs/dgs1mo.csv": "22e4a40be4ba15873b459b95af80bb8d3546767421ad6a105302be4326a82b2a"
+    },
+    "retrospective": true,
+    "calibration_available_as_of": "2026-11-26",
+    "limitations": [
+      "Later quote samples are applied to earlier history; this is not an out-of-sample investable backtest.",
+      "Two full-chain samples, seven quote dates, and only one short-expiry Market Chameleon chain.",
+      "ORATS uses a near-close reference spot; daily IV30 timing is not synchronized to each quote.",
+      "Constant shape across volatility regimes; smoothed wings and frozen term adjustment outside 2\u201345 days.",
+      "No exact listed-expiry history, dividend cash flows, early-exercise model, or quote-size evidence."
+    ],
+    "scores": [
+      {
+        "scope": "All usable quotes",
+        "estimate": "flat_mid",
+        "quotes": 225,
+        "dates": 7,
+        "median_absolute_relative_error": 0.09262027294292674,
+        "date_balanced_mean_absolute_relative_error": 0.40851671327401895,
+        "within_bid_ask": 0.16444444444444445
+      },
+      {
+        "scope": "All usable quotes",
+        "estimate": "fitted_mid",
+        "quotes": 225,
+        "dates": 7,
+        "median_absolute_relative_error": 0.08374446964964744,
+        "date_balanced_mean_absolute_relative_error": 0.10091779000477565,
+        "within_bid_ask": 0.15555555555555556
+      },
+      {
+        "scope": "All usable quotes",
+        "estimate": "heldout_mid",
+        "quotes": 225,
+        "dates": 7,
+        "median_absolute_relative_error": 0.08201766693978851,
+        "date_balanced_mean_absolute_relative_error": 0.12322870923504199,
+        "within_bid_ask": 0.14666666666666667
+      },
+      {
+        "scope": "All usable quotes",
+        "estimate": "lagged_flat_mid",
+        "quotes": 225,
+        "dates": 7,
+        "median_absolute_relative_error": 0.10595233383023461,
+        "date_balanced_mean_absolute_relative_error": 0.31030113838059875,
+        "within_bid_ask": 0.10666666666666667
+      },
+      {
+        "scope": "All usable quotes",
+        "estimate": "lagged_fitted_mid",
+        "quotes": 225,
+        "dates": 7,
+        "median_absolute_relative_error": 0.0823608357351211,
+        "date_balanced_mean_absolute_relative_error": 0.2399127157420353,
+        "within_bid_ask": 0.19555555555555557
+      },
+      {
+        "scope": "25\u201345 DTE",
+        "estimate": "flat_mid",
+        "quotes": 98,
+        "dates": 6,
+        "median_absolute_relative_error": 0.06630372381293992,
+        "date_balanced_mean_absolute_relative_error": 0.4027166874153989,
+        "within_bid_ask": 0.21428571428571427
+      },
+      {
+        "scope": "25\u201345 DTE",
+        "estimate": "fitted_mid",
+        "quotes": 98,
+        "dates": 6,
+        "median_absolute_relative_error": 0.05681283179775609,
+        "date_balanced_mean_absolute_relative_error": 0.06521544181832654,
+        "within_bid_ask": 0.17346938775510204
+      },
+      {
+        "scope": "25\u201345 DTE",
+        "estimate": "heldout_mid",
+        "quotes": 98,
+        "dates": 6,
+        "median_absolute_relative_error": 0.062331381171395694,
+        "date_balanced_mean_absolute_relative_error": 0.07979375105918564,
+        "within_bid_ask": 0.17346938775510204
+      },
+      {
+        "scope": "25\u201345 DTE",
+        "estimate": "lagged_flat_mid",
+        "quotes": 98,
+        "dates": 6,
+        "median_absolute_relative_error": 0.06724340176551985,
+        "date_balanced_mean_absolute_relative_error": 0.2944743040163768,
+        "within_bid_ask": 0.11224489795918367
+      },
+      {
+        "scope": "25\u201345 DTE",
+        "estimate": "lagged_fitted_mid",
+        "quotes": 98,
+        "dates": 6,
+        "median_absolute_relative_error": 0.06435244796659761,
+        "date_balanced_mean_absolute_relative_error": 0.23405553655531022,
+        "within_bid_ask": 0.2755102040816326
+      }
+    ]
+  },
+  "total_runs": 37,
+  "central_cohorts": 34,
+  "end_date": "2026-11-25",
+  "starting_dates": [
+    {
+      "target_date": "2010-03-11",
+      "actual_start": "2010-03-11",
+      "start_kind": "Inception reference",
+      "cohort": "2010_inception"
+    },
+    {
+      "target_date": "2010-07-01",
+      "actual_start": "2010-07-01",
+      "start_kind": "July",
+      "cohort": "2010_07"
+    },
+    {
+      "target_date": "2011-01-01",
+      "actual_start": "2011-01-03",
+      "start_kind": "January",
+      "cohort": "2011_01"
+    },
+    {
+      "target_date": "2011-07-01",
+      "actual_start": "2011-07-01",
+      "start_kind": "July",
+      "cohort": "2011_07"
+    },
+    {
+      "target_date": "2012-01-01",
+      "actual_start": "2012-01-03",
+      "start_kind": "January",
+      "cohort": "2012_01"
+    },
+    {
+      "target_date": "2012-07-01",
+      "actual_start": "2012-07-02",
+      "start_kind": "July",
+      "cohort": "2012_07"
+    },
+    {
+      "target_date": "2013-01-01",
+      "actual_start": "2013-01-02",
+      "start_kind": "January",
+      "cohort": "2013_01"
+    },
+    {
+      "target_date": "2013-07-01",
+      "actual_start": "2013-07-01",
+      "start_kind": "July",
+      "cohort": "2013_07"
+    },
+    {
+      "target_date": "2014-01-01",
+      "actual_start": "2014-01-02",
+      "start_kind": "January",
+      "cohort": "2014_01"
+    },
+    {
+      "target_date": "2014-07-01",
+      "actual_start": "2014-07-01",
+      "start_kind": "July",
+      "cohort": "2014_07"
+    },
+    {
+      "target_date": "2015-01-01",
+      "actual_start": "2015-01-02",
+      "start_kind": "January",
+      "cohort": "2015_01"
+    },
+    {
+      "target_date": "2015-07-01",
+      "actual_start": "2015-07-01",
+      "start_kind": "July",
+      "cohort": "2015_07"
+    },
+    {
+      "target_date": "2016-01-01",
+      "actual_start": "2016-01-04",
+      "start_kind": "January",
+      "cohort": "2016_01"
+    },
+    {
+      "target_date": "2016-07-01",
+      "actual_start": "2016-07-01",
+      "start_kind": "July",
+      "cohort": "2016_07"
+    },
+    {
+      "target_date": "2017-01-01",
+      "actual_start": "2017-01-03",
+      "start_kind": "January",
+      "cohort": "2017_01"
+    },
+    {
+      "target_date": "2017-07-01",
+      "actual_start": "2017-07-03",
+      "start_kind": "July",
+      "cohort": "2017_07"
+    },
+    {
+      "target_date": "2018-01-01",
+      "actual_start": "2018-01-02",
+      "start_kind": "January",
+      "cohort": "2018_01"
+    },
+    {
+      "target_date": "2018-07-01",
+      "actual_start": "2018-07-02",
+      "start_kind": "July",
+      "cohort": "2018_07"
+    },
+    {
+      "target_date": "2019-01-01",
+      "actual_start": "2019-01-02",
+      "start_kind": "January",
+      "cohort": "2019_01"
+    },
+    {
+      "target_date": "2019-07-01",
+      "actual_start": "2019-07-01",
+      "start_kind": "July",
+      "cohort": "2019_07"
+    },
+    {
+      "target_date": "2020-01-01",
+      "actual_start": "2020-01-02",
+      "start_kind": "January",
+      "cohort": "2020_01"
+    },
+    {
+      "target_date": "2020-07-01",
+      "actual_start": "2020-07-01",
+      "start_kind": "July",
+      "cohort": "2020_07"
+    },
+    {
+      "target_date": "2021-01-01",
+      "actual_start": "2021-01-04",
+      "start_kind": "January",
+      "cohort": "2021_01"
+    },
+    {
+      "target_date": "2021-07-01",
+      "actual_start": "2021-07-01",
+      "start_kind": "July",
+      "cohort": "2021_07"
+    },
+    {
+      "target_date": "2022-01-01",
+      "actual_start": "2022-01-03",
+      "start_kind": "January",
+      "cohort": "2022_01"
+    },
+    {
+      "target_date": "2022-07-01",
+      "actual_start": "2022-07-01",
+      "start_kind": "July",
+      "cohort": "2022_07"
+    },
+    {
+      "target_date": "2023-01-01",
+      "actual_start": "2023-01-03",
+      "start_kind": "January",
+      "cohort": "2023_01"
+    },
+    {
+      "target_date": "2023-07-01",
+      "actual_start": "2023-07-03",
+      "start_kind": "July",
+      "cohort": "2023_07"
+    },
+    {
+      "target_date": "2024-01-01",
+      "actual_start": "2024-01-02",
+      "start_kind": "January",
+      "cohort": "2024_01"
+    },
+    {
+      "target_date": "2024-07-01",
+      "actual_start": "2024-07-01",
+      "start_kind": "July",
+      "cohort": "2024_07"
+    },
+    {
+      "target_date": "2025-01-01",
+      "actual_start": "2025-01-02",
+      "start_kind": "January",
+      "cohort": "2025_01"
+    },
+    {
+      "target_date": "2025-07-01",
+      "actual_start": "2025-07-01",
+      "start_kind": "July",
+      "cohort": "2025_07"
+    },
+    {
+      "target_date": "2026-01-01",
+      "actual_start": "2026-01-02",
+      "start_kind": "January",
+      "cohort": "2026_01"
+    },
+    {
+      "target_date": "2026-07-01",
+      "actual_start": "2026-07-01",
+      "start_kind": "July",
+      "cohort": "2026_07"
+    }
+  ],
+  "iv_coverage": {
+    "source_rows": 4147,
+    "source_start": "2010-04-05",
+    "source_end": "2026-11-25",
+    "latest_iv30_percent": 209.96,
+    "price_days": 4205,
+    "iv_days": 4166,
+    "missing_fallback_days": 17,
+    "stale_fallback_days": 22,
+    "max_prior_observation_age_days": 36,
+    "max_allowed_age_days": 7,
+    "annual_percent_to_decimal_divisor": 100,
+    "first_iv_pricing_date": "2010-04-06",
+    "latest_pricing_vol_percent": 202.18000000000004,
+    "latest_pricing_source": "IV30",
+    "same_day_iv_not_used": true
+  },
+  "blank_price_rows_removed": 2731,
+  "checks": "passed",
+  "selection_order": "First rung per expiry closest to 50% of spot; subsequent new strikes 10% below lowest live strike, rounded to nearest $0.50; existing partial combinations may top up to ten contracts",
+  "strike_spacing_scope": "Separate ladder per expiry; persists across entry dates until expiry; split-adjusted",
+  "average_share_cost_definition": "Total assignment cost of shares still held / shares still held, adjusted for splits, before option premiums; null when no shares are held",
+  "prices_are": "Retrospective approximation, not historical executable quotes",
+  "sensitivity": "Inception runs only; 0, 0.5, 1, 1.5 times the fitted log-IV adjustment; not confidence intervals",
+  "listing_assumption": "Synthetic $0.50 strikes and trading-day expiries, as in prior backtest",
+  "execution": "5% haircut on time value only; intrinsic value retained; $0.65 commission"
+}

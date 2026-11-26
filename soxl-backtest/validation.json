@@ -1,0 +1,14 @@
+{
+  "unit_tests_passed": 38,
+  "accounts_verified": 37,
+  "central_starting_dates": 34,
+  "spacing_rungs_replayed": 35188,
+  "daily_basis_rows_replayed": 86550,
+  "basis_definition": "Share-weighted assignment cost of remaining shares, split-adjusted, before option premiums",
+  "status": "passed",
+  "embedded_tables_verified": 102,
+  "embedded_rows_verified": 226036,
+  "desktop_tables": "passed",
+  "mobile_layout": "passed",
+  "browser_errors": []
+}

@@ -1,0 +1,153 @@
+{
+  "coefficients": {
+    "intercept": 0.05392505413079611,
+    "skew": 0.2979436687765362,
+    "term": -0.0020493950723918775
+  },
+  "formula": "sigma = lagged_IV30 * exp(strength * (intercept + skew * 0.75*tanh(log(S/K)/0.75) + term * log(30/clamp(DTE,2,45))))",
+  "fitted_to": "Midpoint-implied volatility / same-day IV30; lagged Treasury rate; zero dividends",
+  "date_balanced": true,
+  "usable_quotes": 225,
+  "quote_dates": [
+    "2024-01-03",
+    "2026-07-06",
+    "2026-07-27",
+    "2026-09-28",
+    "2026-10-05",
+    "2026-11-23",
+    "2026-11-25"
+  ],
+  "estimator": {
+    "method": "Box-constrained ridge with Huber IRLS",
+    "iterations": 12,
+    "huber_log_iv_cutoff": 0.1,
+    "ridge_penalties": [
+      0.01,
+      0.02,
+      0.02
+    ],
+    "coefficient_bounds": [
+      [
+        -0.2,
+        0.2
+      ],
+      [
+        0.0,
+        0.7
+      ],
+      [
+        -0.15,
+        0.2
+      ]
+    ]
+  },
+  "quotes_25_45_dte": 98,
+  "source_sha256": {
+    "soxl_iv_research/orats_soxl_20240103_sample.csv": "8f68cad172f03b7ec13b89096ea4cf8aced5bd820e3166fc587c4a65303c97f1",
+    "soxl_marketchameleon_history/OptionChain_SOXL 27-Nov-26_20261125.csv": "9045fecdfdacd1bddee0d09c402d33aa8f0d1fac61b7b328674d0244f6e22677",
+    "soxl_quote_audit/quote_comparisons.csv": "61b1c3ea4b0a82168d6258bb93ae4c95fedc87d2fd65455c2ff715e298d39707",
+    "soxl_yield_backtest_unrestricted_calls/inputs/HistoricalIV_SOXL.csv": "8e0a5c2b4b4adde43fd9ad274be0a475a06b2e38da217d6e4dda76ef54e655de",
+    "soxl_yield_backtest_unrestricted_calls/inputs/dgs1mo.csv": "22e4a40be4ba15873b459b95af80bb8d3546767421ad6a105302be4326a82b2a"
+  },
+  "retrospective": true,
+  "calibration_available_as_of": "2026-11-26",
+  "limitations": [
+    "Later quote samples are applied to earlier history; this is not an out-of-sample investable backtest.",
+    "Two full-chain samples, seven quote dates, and only one short-expiry Market Chameleon chain.",
+    "ORATS uses a near-close reference spot; daily IV30 timing is not synchronized to each quote.",
+    "Constant shape across volatility regimes; smoothed wings and frozen term adjustment outside 2\u201345 days.",
+    "No exact listed-expiry history, dividend cash flows, early-exercise model, or quote-size evidence."
+  ],
+  "scores": [
+    {
+      "scope": "All usable quotes",
+      "estimate": "flat_mid",
+      "quotes": 225,
+      "dates": 7,
+      "median_absolute_relative_error": 0.09262027294292674,
+      "date_balanced_mean_absolute_relative_error": 0.40851671327401895,
+      "within_bid_ask": 0.16444444444444445
+    },
+    {
+      "scope": "All usable quotes",
+      "estimate": "fitted_mid",
+      "quotes": 225,
+      "dates": 7,
+      "median_absolute_relative_error": 0.08374446964964744,
+      "date_balanced_mean_absolute_relative_error": 0.10091779000477565,
+      "within_bid_ask": 0.15555555555555556
+    },
+    {
+      "scope": "All usable quotes",
+      "estimate": "heldout_mid",
+      "quotes": 225,
+      "dates": 7,
+      "median_absolute_relative_error": 0.08201766693978851,
+      "date_balanced_mean_absolute_relative_error": 0.12322870923504199,
+      "within_bid_ask": 0.14666666666666667
+    },
+    {
+      "scope": "All usable quotes",
+      "estimate": "lagged_flat_mid",
+      "quotes": 225,
+      "dates": 7,
+      "median_absolute_relative_error": 0.10595233383023461,
+      "date_balanced_mean_absolute_relative_error": 0.31030113838059875,
+      "within_bid_ask": 0.10666666666666667
+    },
+    {
+      "scope": "All usable quotes",
+      "estimate": "lagged_fitted_mid",
+      "quotes": 225,
+      "dates": 7,
+      "median_absolute_relative_error": 0.0823608357351211,
+      "date_balanced_mean_absolute_relative_error": 0.2399127157420353,
+      "within_bid_ask": 0.19555555555555557
+    },
+    {
+      "scope": "25\u201345 DTE",
+      "estimate": "flat_mid",
+      "quotes": 98,
+      "dates": 6,
+      "median_absolute_relative_error": 0.06630372381293992,
+      "date_balanced_mean_absolute_relative_error": 0.4027166874153989,
+      "within_bid_ask": 0.21428571428571427
+    },
+    {
+      "scope": "25\u201345 DTE",
+      "estimate": "fitted_mid",
+      "quotes": 98,
+      "dates": 6,
+      "median_absolute_relative_error": 0.05681283179775609,
+      "date_balanced_mean_absolute_relative_error": 0.06521544181832654,
+      "within_bid_ask": 0.17346938775510204
+    },
+    {
+      "scope": "25\u201345 DTE",
+      "estimate": "heldout_mid",
+      "quotes": 98,
+      "dates": 6,
+      "median_absolute_relative_error": 0.062331381171395694,
+      "date_balanced_mean_absolute_relative_error": 0.07979375105918564,
+      "within_bid_ask": 0.17346938775510204
+    },
+    {
+      "scope": "25\u201345 DTE",
+      "estimate": "lagged_flat_mid",
+      "quotes": 98,
+      "dates": 6,
+      "median_absolute_relative_error": 0.06724340176551985,
+      "date_balanced_mean_absolute_relative_error": 0.2944743040163768,
+      "within_bid_ask": 0.11224489795918367
+    },
+    {
+      "scope": "25\u201345 DTE",
+      "estimate": "lagged_fitted_mid",
+      "quotes": 98,
+      "dates": 6,
+      "median_absolute_relative_error": 0.06435244796659761,
+      "date_balanced_mean_absolute_relative_error": 0.23405553655531022,
+      "within_bid_ask": 0.2755102040816326
+    }
+  ]
+}
