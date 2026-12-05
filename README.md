@@ -2,7 +2,7 @@
 
 Published at https://rishimaheshwari.github.io/soxl-backtest/.
 
-Static snapshot through November 25, 2026: $1M starting cash, 25–45 DTE,
+Static snapshot through 2026-12-04: $1M starting cash, 25–45 DTE,
 1.5%–2% put premium hurdle, approximately 10% descending strike steps per expiry,
 covered calls at original assignment basis, and cash earning the Treasury proxy.
 
@@ -19,7 +19,7 @@ GitHub Pages serves the main branch root. `.nojekyll` preserves static assets.
 
 Published at https://rishimaheshwari.github.io/tqqq-backtest/.
 
-Approximate monthly screenshot IV, a TQQQ-specific one-date ORATS calibration,
+Monthly and recent daily screenshot IV, a TQQQ-specific one-date ORATS calibration,
 yield-driven strikes without a 50%-spot preference, and the same portfolio rules.
 34 starting-date accounts plus five inception sensitivity scenarios.
 Raw vendor quotes and input snapshots are not published.

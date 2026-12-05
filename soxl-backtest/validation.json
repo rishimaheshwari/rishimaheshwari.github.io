@@ -1,14 +1,352 @@
 {
-  "unit_tests_passed": 38,
-  "accounts_verified": 37,
-  "central_starting_dates": 34,
-  "spacing_rungs_replayed": 35188,
-  "daily_basis_rows_replayed": 86550,
-  "basis_definition": "Share-weighted assignment cost of remaining shares, split-adjusted, before option premiums",
   "status": "passed",
-  "embedded_tables_verified": 102,
-  "embedded_rows_verified": 226036,
-  "desktop_tables": "passed",
-  "mobile_layout": "passed",
-  "browser_errors": []
+  "accounts": 37,
+  "end_date": "2026-12-04",
+  "checks": [
+    "NAV and cash accounting",
+    "yield band",
+    "25\u201345 DTE",
+    "contract cap",
+    "strike spacing",
+    "covered calls at basis",
+    "weighted share basis"
+  ],
+  "summary_checks": [
+    {
+      "variant": "central",
+      "cohort": "2011_01",
+      "max_combo_after_order": 10.0,
+      "calls_at_original_basis": 2732,
+      "checked_deployment_days": 966,
+      "spaced_rungs_checked": 1656,
+      "average_basis_days_checked": 4005
+    },
+    {
+      "variant": "central",
+      "cohort": "2010_07",
+      "max_combo_after_order": 10.0,
+      "calls_at_original_basis": 2832,
+      "checked_deployment_days": 921,
+      "spaced_rungs_checked": 1729,
+      "average_basis_days_checked": 4133
+    },
+    {
+      "variant": "central",
+      "cohort": "2010_inception",
+      "max_combo_after_order": 10.0,
+      "calls_at_original_basis": 2920,
+      "checked_deployment_days": 894,
+      "spaced_rungs_checked": 1782,
+      "average_basis_days_checked": 4211
+    },
+    {
+      "variant": "central",
+      "cohort": "2012_07",
+      "max_combo_after_order": 10.0,
+      "calls_at_original_basis": 2093,
+      "checked_deployment_days": 1225,
+      "spaced_rungs_checked": 1390,
+      "average_basis_days_checked": 3628
+    },
+    {
+      "variant": "central",
+      "cohort": "2012_01",
+      "max_combo_after_order": 10.0,
+      "calls_at_original_basis": 2270,
+      "checked_deployment_days": 1102,
+      "spaced_rungs_checked": 1461,
+      "average_basis_days_checked": 3753
+    },
+    {
+      "variant": "central",
+      "cohort": "2011_07",
+      "max_combo_after_order": 10.0,
+      "calls_at_original_basis": 2476,
+      "checked_deployment_days": 935,
+      "spaced_rungs_checked": 1639,
+      "average_basis_days_checked": 3880
+    },
+    {
+      "variant": "central",
+      "cohort": "2014_01",
+      "max_combo_after_order": 10.0,
+      "calls_at_original_basis": 1990,
+      "checked_deployment_days": 1340,
+      "spaced_rungs_checked": 1200,
+      "average_basis_days_checked": 3251
+    },
+    {
+      "variant": "central",
+      "cohort": "2013_07",
+      "max_combo_after_order": 10.0,
+      "calls_at_original_basis": 2111,
+      "checked_deployment_days": 1367,
+      "spaced_rungs_checked": 1196,
+      "average_basis_days_checked": 3379
+    },
+    {
+      "variant": "central",
+      "cohort": "2013_01",
+      "max_combo_after_order": 10.0,
+      "calls_at_original_basis": 2025,
+      "checked_deployment_days": 1335,
+      "spaced_rungs_checked": 1291,
+      "average_basis_days_checked": 3503
+    },
+    {
+      "variant": "central",
+      "cohort": "2015_07",
+      "max_combo_after_order": 10.0,
+      "calls_at_original_basis": 1551,
+      "checked_deployment_days": 1062,
+      "spaced_rungs_checked": 1184,
+      "average_basis_days_checked": 2875
+    },
+    {
+      "variant": "central",
+      "cohort": "2015_01",
+      "max_combo_after_order": 10.0,
+      "calls_at_original_basis": 1945,
+      "checked_deployment_days": 1358,
+      "spaced_rungs_checked": 1106,
+      "average_basis_days_checked": 2999
+    },
+    {
+      "variant": "central",
+      "cohort": "2014_07",
+      "max_combo_after_order": 10.0,
+      "calls_at_original_basis": 2037,
+      "checked_deployment_days": 1362,
+      "spaced_rungs_checked": 1143,
+      "average_basis_days_checked": 3127
+    },
+    {
+      "variant": "central",
+      "cohort": "2016_01",
+      "max_combo_after_order": 10.0,
+      "calls_at_original_basis": 1422,
+      "checked_deployment_days": 1073,
+      "spaced_rungs_checked": 1133,
+      "average_basis_days_checked": 2747
+    },
+    {
+      "variant": "central",
+      "cohort": "2016_07",
+      "max_combo_after_order": 10.0,
+      "calls_at_original_basis": 1349,
+      "checked_deployment_days": 1103,
+      "spaced_rungs_checked": 1035,
+      "average_basis_days_checked": 2622
+    },
+    {
+      "variant": "central",
+      "cohort": "2017_01",
+      "max_combo_after_order": 10.0,
+      "calls_at_original_basis": 1354,
+      "checked_deployment_days": 1031,
+      "spaced_rungs_checked": 1017,
+      "average_basis_days_checked": 2495
+    },
+    {
+      "variant": "central",
+      "cohort": "2018_07",
+      "max_combo_after_order": 10.0,
+      "calls_at_original_basis": 1275,
+      "checked_deployment_days": 691,
+      "spaced_rungs_checked": 998,
+      "average_basis_days_checked": 2119
+    },
+    {
+      "variant": "central",
+      "cohort": "2018_01",
+      "max_combo_after_order": 10.0,
+      "calls_at_original_basis": 1311,
+      "checked_deployment_days": 814,
+      "spaced_rungs_checked": 1003,
+      "average_basis_days_checked": 2244
+    },
+    {
+      "variant": "central",
+      "cohort": "2017_07",
+      "max_combo_after_order": 10.0,
+      "calls_at_original_basis": 1353,
+      "checked_deployment_days": 921,
+      "spaced_rungs_checked": 1009,
+      "average_basis_days_checked": 2370
+    },
+    {
+      "variant": "central",
+      "cohort": "2020_01",
+      "max_combo_after_order": 10.0,
+      "calls_at_original_basis": 1071,
+      "checked_deployment_days": 472,
+      "spaced_rungs_checked": 850,
+      "average_basis_days_checked": 1741
+    },
+    {
+      "variant": "central",
+      "cohort": "2019_01",
+      "max_combo_after_order": 10.0,
+      "calls_at_original_basis": 1202,
+      "checked_deployment_days": 622,
+      "spaced_rungs_checked": 964,
+      "average_basis_days_checked": 1993
+    },
+    {
+      "variant": "central",
+      "cohort": "2019_07",
+      "max_combo_after_order": 10.0,
+      "calls_at_original_basis": 1187,
+      "checked_deployment_days": 527,
+      "spaced_rungs_checked": 927,
+      "average_basis_days_checked": 1869
+    },
+    {
+      "variant": "central",
+      "cohort": "2021_07",
+      "max_combo_after_order": 10.0,
+      "calls_at_original_basis": 899,
+      "checked_deployment_days": 290,
+      "spaced_rungs_checked": 705,
+      "average_basis_days_checked": 1364
+    },
+    {
+      "variant": "central",
+      "cohort": "2021_01",
+      "max_combo_after_order": 10.0,
+      "calls_at_original_basis": 961,
+      "checked_deployment_days": 383,
+      "spaced_rungs_checked": 708,
+      "average_basis_days_checked": 1488
+    },
+    {
+      "variant": "central",
+      "cohort": "2020_07",
+      "max_combo_after_order": 10.0,
+      "calls_at_original_basis": 1025,
+      "checked_deployment_days": 435,
+      "spaced_rungs_checked": 762,
+      "average_basis_days_checked": 1616
+    },
+    {
+      "variant": "central",
+      "cohort": "2022_07",
+      "max_combo_after_order": 10.0,
+      "calls_at_original_basis": 651,
+      "checked_deployment_days": 217,
+      "spaced_rungs_checked": 585,
+      "average_basis_days_checked": 1112
+    },
+    {
+      "variant": "central",
+      "cohort": "2022_01",
+      "max_combo_after_order": 10.0,
+      "calls_at_original_basis": 963,
+      "checked_deployment_days": 874,
+      "spaced_rungs_checked": 253,
+      "average_basis_days_checked": 1236
+    },
+    {
+      "variant": "central",
+      "cohort": "2023_01",
+      "max_combo_after_order": 10.0,
+      "calls_at_original_basis": 584,
+      "checked_deployment_days": 286,
+      "spaced_rungs_checked": 438,
+      "average_basis_days_checked": 985
+    },
+    {
+      "variant": "central",
+      "cohort": "2024_01",
+      "max_combo_after_order": 10.0,
+      "calls_at_original_basis": 553,
+      "checked_deployment_days": 387,
+      "spaced_rungs_checked": 219,
+      "average_basis_days_checked": 735
+    },
+    {
+      "variant": "central",
+      "cohort": "2023_07",
+      "max_combo_after_order": 10.0,
+      "calls_at_original_basis": 582,
+      "checked_deployment_days": 352,
+      "spaced_rungs_checked": 364,
+      "average_basis_days_checked": 861
+    },
+    {
+      "variant": "central",
+      "cohort": "2024_07",
+      "max_combo_after_order": 10.0,
+      "calls_at_original_basis": 428,
+      "checked_deployment_days": 443,
+      "spaced_rungs_checked": 144,
+      "average_basis_days_checked": 611
+    },
+    {
+      "variant": "central",
+      "cohort": "2026_01",
+      "max_combo_after_order": 10.0,
+      "calls_at_original_basis": 29,
+      "checked_deployment_days": 201,
+      "spaced_rungs_checked": 59,
+      "average_basis_days_checked": 233
+    },
+    {
+      "variant": "central",
+      "cohort": "2025_07",
+      "max_combo_after_order": 10.0,
+      "calls_at_original_basis": 28,
+      "checked_deployment_days": 199,
+      "spaced_rungs_checked": 120,
+      "average_basis_days_checked": 361
+    },
+    {
+      "variant": "central",
+      "cohort": "2025_01",
+      "max_combo_after_order": 10.0,
+      "calls_at_original_basis": 132,
+      "checked_deployment_days": 175,
+      "spaced_rungs_checked": 188,
+      "average_basis_days_checked": 483
+    },
+    {
+      "variant": "central",
+      "cohort": "2026_07",
+      "max_combo_after_order": 10.0,
+      "calls_at_original_basis": 28,
+      "checked_deployment_days": 105,
+      "spaced_rungs_checked": 7,
+      "average_basis_days_checked": 110
+    },
+    {
+      "variant": "flat",
+      "cohort": "2010_inception",
+      "max_combo_after_order": 10.0,
+      "calls_at_original_basis": 4517,
+      "checked_deployment_days": 1360,
+      "spaced_rungs_checked": 1387,
+      "average_basis_days_checked": 4211
+    },
+    {
+      "variant": "half",
+      "cohort": "2010_inception",
+      "max_combo_after_order": 10.0,
+      "calls_at_original_basis": 3643,
+      "checked_deployment_days": 1114,
+      "spaced_rungs_checked": 1561,
+      "average_basis_days_checked": 4211
+    },
+    {
+      "variant": "strong",
+      "cohort": "2010_inception",
+      "max_combo_after_order": 10.0,
+      "calls_at_original_basis": 1966,
+      "checked_deployment_days": 774,
+      "spaced_rungs_checked": 2071,
+      "average_basis_days_checked": 4211
+    }
+  ],
+  "unit_tests_passed": 42,
+  "embedded_tables_checked": 102,
+  "embedded_rows_checked": 227109
 }

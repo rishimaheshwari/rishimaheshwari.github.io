@@ -1,332 +1,331 @@
 {
   "status": "passed",
   "accounts": 39,
+  "end_date": "2026-12-04",
   "checks": [
-    "NAV accounting",
-    "cash collateral",
+    "NAV and cash accounting",
+    "yield band",
     "25\u201345 DTE",
-    "put yield band",
-    "ten contracts per combination",
-    "split-adjusted 10% ladders",
-    "covered calls at assignment basis",
-    "daily weighted share cost basis",
-    "strictly lagged IV"
+    "contract cap",
+    "strike spacing",
+    "covered calls at basis",
+    "weighted share basis"
   ],
   "summary_checks": [
     {
       "variant": "central",
-      "cohort": "2011_01",
-      "max_combo_after_order": 10.0,
-      "calls_at_assignment_basis": 3533,
-      "spaced_rungs_checked": 1432,
-      "average_basis_days_checked": 3999
-    },
-    {
-      "variant": "central",
-      "cohort": "2010_07",
-      "max_combo_after_order": 10.0,
-      "calls_at_assignment_basis": 3489,
-      "spaced_rungs_checked": 1487,
-      "average_basis_days_checked": 4127
-    },
-    {
-      "variant": "central",
       "cohort": "2010_inception",
       "max_combo_after_order": 10.0,
-      "calls_at_assignment_basis": 3548,
-      "spaced_rungs_checked": 1534,
-      "average_basis_days_checked": 4224
+      "calls_at_assignment_basis": 3535,
+      "spaced_rungs_checked": 1565,
+      "average_basis_days_checked": 4230
     },
     {
       "variant": "central",
       "cohort": "2011_07",
       "max_combo_after_order": 10.0,
-      "calls_at_assignment_basis": 3476,
-      "spaced_rungs_checked": 1389,
-      "average_basis_days_checked": 3874
+      "calls_at_assignment_basis": 3496,
+      "spaced_rungs_checked": 1419,
+      "average_basis_days_checked": 3880
     },
     {
       "variant": "central",
-      "cohort": "2012_07",
+      "cohort": "2011_01",
       "max_combo_after_order": 10.0,
-      "calls_at_assignment_basis": 3296,
-      "spaced_rungs_checked": 1280,
-      "average_basis_days_checked": 3622
+      "calls_at_assignment_basis": 3487,
+      "spaced_rungs_checked": 1469,
+      "average_basis_days_checked": 4005
+    },
+    {
+      "variant": "central",
+      "cohort": "2010_07",
+      "max_combo_after_order": 10.0,
+      "calls_at_assignment_basis": 3483,
+      "spaced_rungs_checked": 1519,
+      "average_basis_days_checked": 4133
     },
     {
       "variant": "central",
       "cohort": "2012_01",
       "max_combo_after_order": 10.0,
-      "calls_at_assignment_basis": 3425,
-      "spaced_rungs_checked": 1324,
-      "average_basis_days_checked": 3747
+      "calls_at_assignment_basis": 3450,
+      "spaced_rungs_checked": 1359,
+      "average_basis_days_checked": 3753
+    },
+    {
+      "variant": "central",
+      "cohort": "2012_07",
+      "max_combo_after_order": 10.0,
+      "calls_at_assignment_basis": 3251,
+      "spaced_rungs_checked": 1309,
+      "average_basis_days_checked": 3628
     },
     {
       "variant": "central",
       "cohort": "2013_01",
       "max_combo_after_order": 10.0,
-      "calls_at_assignment_basis": 3151,
-      "spaced_rungs_checked": 1210,
-      "average_basis_days_checked": 3497
+      "calls_at_assignment_basis": 3162,
+      "spaced_rungs_checked": 1241,
+      "average_basis_days_checked": 3503
     },
     {
       "variant": "central",
       "cohort": "2013_07",
       "max_combo_after_order": 10.0,
-      "calls_at_assignment_basis": 3165,
-      "spaced_rungs_checked": 1162,
-      "average_basis_days_checked": 3373
+      "calls_at_assignment_basis": 3127,
+      "spaced_rungs_checked": 1213,
+      "average_basis_days_checked": 3379
     },
     {
       "variant": "central",
       "cohort": "2014_01",
       "max_combo_after_order": 10.0,
-      "calls_at_assignment_basis": 3143,
-      "spaced_rungs_checked": 1120,
-      "average_basis_days_checked": 3245
+      "calls_at_assignment_basis": 3112,
+      "spaced_rungs_checked": 1156,
+      "average_basis_days_checked": 3251
     },
     {
       "variant": "central",
       "cohort": "2014_07",
       "max_combo_after_order": 10.0,
-      "calls_at_assignment_basis": 3165,
-      "spaced_rungs_checked": 963,
-      "average_basis_days_checked": 3121
+      "calls_at_assignment_basis": 3196,
+      "spaced_rungs_checked": 1008,
+      "average_basis_days_checked": 3127
     },
     {
       "variant": "central",
       "cohort": "2015_01",
       "max_combo_after_order": 10.0,
-      "calls_at_assignment_basis": 3044,
-      "spaced_rungs_checked": 837,
-      "average_basis_days_checked": 2993
+      "calls_at_assignment_basis": 3059,
+      "spaced_rungs_checked": 864,
+      "average_basis_days_checked": 2999
     },
     {
       "variant": "central",
       "cohort": "2015_07",
       "max_combo_after_order": 10.0,
-      "calls_at_assignment_basis": 3034,
-      "spaced_rungs_checked": 764,
-      "average_basis_days_checked": 2869
-    },
-    {
-      "variant": "central",
-      "cohort": "2017_01",
-      "max_combo_after_order": 10.0,
-      "calls_at_assignment_basis": 2397,
-      "spaced_rungs_checked": 613,
-      "average_basis_days_checked": 2489
+      "calls_at_assignment_basis": 2955,
+      "spaced_rungs_checked": 825,
+      "average_basis_days_checked": 2875
     },
     {
       "variant": "central",
       "cohort": "2016_01",
       "max_combo_after_order": 10.0,
-      "calls_at_assignment_basis": 2714,
-      "spaced_rungs_checked": 713,
-      "average_basis_days_checked": 2741
+      "calls_at_assignment_basis": 2635,
+      "spaced_rungs_checked": 757,
+      "average_basis_days_checked": 2747
     },
     {
       "variant": "central",
       "cohort": "2016_07",
       "max_combo_after_order": 10.0,
-      "calls_at_assignment_basis": 2630,
-      "spaced_rungs_checked": 626,
-      "average_basis_days_checked": 2616
-    },
-    {
-      "variant": "central",
-      "cohort": "2018_07",
-      "max_combo_after_order": 10.0,
-      "calls_at_assignment_basis": 1917,
-      "spaced_rungs_checked": 459,
-      "average_basis_days_checked": 2113
-    },
-    {
-      "variant": "central",
-      "cohort": "2018_01",
-      "max_combo_after_order": 10.0,
-      "calls_at_assignment_basis": 2109,
-      "spaced_rungs_checked": 525,
-      "average_basis_days_checked": 2238
+      "calls_at_assignment_basis": 2653,
+      "spaced_rungs_checked": 641,
+      "average_basis_days_checked": 2622
     },
     {
       "variant": "central",
       "cohort": "2017_07",
       "max_combo_after_order": 10.0,
-      "calls_at_assignment_basis": 2264,
-      "spaced_rungs_checked": 583,
-      "average_basis_days_checked": 2364
+      "calls_at_assignment_basis": 2348,
+      "spaced_rungs_checked": 599,
+      "average_basis_days_checked": 2370
     },
     {
       "variant": "central",
-      "cohort": "2020_01",
+      "cohort": "2017_01",
       "max_combo_after_order": 10.0,
-      "calls_at_assignment_basis": 1241,
-      "spaced_rungs_checked": 314,
-      "average_basis_days_checked": 1735
+      "calls_at_assignment_basis": 2589,
+      "spaced_rungs_checked": 646,
+      "average_basis_days_checked": 2495
     },
     {
       "variant": "central",
-      "cohort": "2019_07",
+      "cohort": "2018_01",
       "max_combo_after_order": 10.0,
-      "calls_at_assignment_basis": 1401,
-      "spaced_rungs_checked": 371,
-      "average_basis_days_checked": 1863
+      "calls_at_assignment_basis": 2172,
+      "spaced_rungs_checked": 553,
+      "average_basis_days_checked": 2244
     },
     {
       "variant": "central",
       "cohort": "2019_01",
       "max_combo_after_order": 10.0,
-      "calls_at_assignment_basis": 1544,
-      "spaced_rungs_checked": 434,
-      "average_basis_days_checked": 1987
+      "calls_at_assignment_basis": 1460,
+      "spaced_rungs_checked": 493,
+      "average_basis_days_checked": 1993
     },
     {
       "variant": "central",
-      "cohort": "2021_07",
+      "cohort": "2019_07",
       "max_combo_after_order": 10.0,
-      "calls_at_assignment_basis": 857,
-      "spaced_rungs_checked": 182,
-      "average_basis_days_checked": 1358
+      "calls_at_assignment_basis": 1364,
+      "spaced_rungs_checked": 394,
+      "average_basis_days_checked": 1869
+    },
+    {
+      "variant": "central",
+      "cohort": "2018_07",
+      "max_combo_after_order": 10.0,
+      "calls_at_assignment_basis": 2016,
+      "spaced_rungs_checked": 511,
+      "average_basis_days_checked": 2119
     },
     {
       "variant": "central",
       "cohort": "2021_01",
       "max_combo_after_order": 10.0,
-      "calls_at_assignment_basis": 1085,
-      "spaced_rungs_checked": 225,
-      "average_basis_days_checked": 1482
+      "calls_at_assignment_basis": 1045,
+      "spaced_rungs_checked": 263,
+      "average_basis_days_checked": 1488
     },
     {
       "variant": "central",
       "cohort": "2020_07",
       "max_combo_after_order": 10.0,
-      "calls_at_assignment_basis": 1093,
-      "spaced_rungs_checked": 241,
-      "average_basis_days_checked": 1610
+      "calls_at_assignment_basis": 1080,
+      "spaced_rungs_checked": 296,
+      "average_basis_days_checked": 1616
+    },
+    {
+      "variant": "central",
+      "cohort": "2020_01",
+      "max_combo_after_order": 10.0,
+      "calls_at_assignment_basis": 1311,
+      "spaced_rungs_checked": 371,
+      "average_basis_days_checked": 1741
     },
     {
       "variant": "central",
       "cohort": "2022_01",
       "max_combo_after_order": 10.0,
-      "calls_at_assignment_basis": 473,
-      "spaced_rungs_checked": 116,
-      "average_basis_days_checked": 1230
+      "calls_at_assignment_basis": 502,
+      "spaced_rungs_checked": 133,
+      "average_basis_days_checked": 1236
     },
     {
       "variant": "central",
       "cohort": "2022_07",
       "max_combo_after_order": 10.0,
-      "calls_at_assignment_basis": 446,
-      "spaced_rungs_checked": 368,
-      "average_basis_days_checked": 1106
+      "calls_at_assignment_basis": 478,
+      "spaced_rungs_checked": 402,
+      "average_basis_days_checked": 1112
     },
     {
       "variant": "central",
-      "cohort": "2023_01",
+      "cohort": "2021_07",
       "max_combo_after_order": 10.0,
-      "calls_at_assignment_basis": 300,
-      "spaced_rungs_checked": 244,
-      "average_basis_days_checked": 979
-    },
-    {
-      "variant": "central",
-      "cohort": "2023_07",
-      "max_combo_after_order": 10.0,
-      "calls_at_assignment_basis": 247,
-      "spaced_rungs_checked": 188,
-      "average_basis_days_checked": 855
+      "calls_at_assignment_basis": 846,
+      "spaced_rungs_checked": 215,
+      "average_basis_days_checked": 1364
     },
     {
       "variant": "central",
       "cohort": "2024_01",
       "max_combo_after_order": 10.0,
-      "calls_at_assignment_basis": 208,
-      "spaced_rungs_checked": 120,
-      "average_basis_days_checked": 729
+      "calls_at_assignment_basis": 223,
+      "spaced_rungs_checked": 144,
+      "average_basis_days_checked": 735
     },
     {
       "variant": "central",
-      "cohort": "2024_07",
+      "cohort": "2023_01",
       "max_combo_after_order": 10.0,
-      "calls_at_assignment_basis": 168,
-      "spaced_rungs_checked": 96,
-      "average_basis_days_checked": 605
+      "calls_at_assignment_basis": 309,
+      "spaced_rungs_checked": 266,
+      "average_basis_days_checked": 985
     },
     {
       "variant": "central",
-      "cohort": "2025_01",
+      "cohort": "2023_07",
       "max_combo_after_order": 10.0,
-      "calls_at_assignment_basis": 131,
-      "spaced_rungs_checked": 75,
-      "average_basis_days_checked": 477
-    },
-    {
-      "variant": "central",
-      "cohort": "2026_01",
-      "max_combo_after_order": 10.0,
-      "calls_at_assignment_basis": 49,
-      "spaced_rungs_checked": 34,
-      "average_basis_days_checked": 227
+      "calls_at_assignment_basis": 284,
+      "spaced_rungs_checked": 223,
+      "average_basis_days_checked": 861
     },
     {
       "variant": "central",
       "cohort": "2025_07",
       "max_combo_after_order": 10.0,
-      "calls_at_assignment_basis": 57,
-      "spaced_rungs_checked": 54,
-      "average_basis_days_checked": 355
+      "calls_at_assignment_basis": 78,
+      "spaced_rungs_checked": 63,
+      "average_basis_days_checked": 361
+    },
+    {
+      "variant": "central",
+      "cohort": "2025_01",
+      "max_combo_after_order": 10.0,
+      "calls_at_assignment_basis": 146,
+      "spaced_rungs_checked": 82,
+      "average_basis_days_checked": 483
+    },
+    {
+      "variant": "central",
+      "cohort": "2024_07",
+      "max_combo_after_order": 10.0,
+      "calls_at_assignment_basis": 184,
+      "spaced_rungs_checked": 112,
+      "average_basis_days_checked": 611
     },
     {
       "variant": "central",
       "cohort": "2026_07",
       "max_combo_after_order": 10.0,
-      "calls_at_assignment_basis": 33,
-      "spaced_rungs_checked": 4,
-      "average_basis_days_checked": 104
+      "calls_at_assignment_basis": 45,
+      "spaced_rungs_checked": 7,
+      "average_basis_days_checked": 110
+    },
+    {
+      "variant": "central",
+      "cohort": "2026_01",
+      "max_combo_after_order": 10.0,
+      "calls_at_assignment_basis": 56,
+      "spaced_rungs_checked": 41,
+      "average_basis_days_checked": 233
     },
     {
       "variant": "flat",
       "cohort": "2010_inception",
       "max_combo_after_order": 10.0,
-      "calls_at_assignment_basis": 4823,
-      "spaced_rungs_checked": 1175,
-      "average_basis_days_checked": 4224
+      "calls_at_assignment_basis": 4843,
+      "spaced_rungs_checked": 1213,
+      "average_basis_days_checked": 4230
     },
     {
       "variant": "half",
       "cohort": "2010_inception",
       "max_combo_after_order": 10.0,
       "calls_at_assignment_basis": 4059,
-      "spaced_rungs_checked": 1301,
-      "average_basis_days_checked": 4224
+      "spaced_rungs_checked": 1349,
+      "average_basis_days_checked": 4230
     },
     {
       "variant": "strong",
       "cohort": "2010_inception",
       "max_combo_after_order": 10.0,
-      "calls_at_assignment_basis": 2531,
-      "spaced_rungs_checked": 1793,
-      "average_basis_days_checked": 4224
+      "calls_at_assignment_basis": 2565,
+      "spaced_rungs_checked": 1860,
+      "average_basis_days_checked": 4230
     },
     {
       "variant": "iv_low",
       "cohort": "2010_inception",
       "max_combo_after_order": 10.0,
-      "calls_at_assignment_basis": 4692,
-      "spaced_rungs_checked": 1086,
-      "average_basis_days_checked": 4224
+      "calls_at_assignment_basis": 4760,
+      "spaced_rungs_checked": 1142,
+      "average_basis_days_checked": 4230
     },
     {
       "variant": "iv_high",
       "cohort": "2010_inception",
       "max_combo_after_order": 10.0,
-      "calls_at_assignment_basis": 2053,
-      "spaced_rungs_checked": 1752,
-      "average_basis_days_checked": 4224
+      "calls_at_assignment_basis": 2048,
+      "spaced_rungs_checked": 1830,
+      "average_basis_days_checked": 4230
     }
   ],
-  "unit_tests_passed": 41,
+  "unit_tests_passed": 42,
   "embedded_tables_checked": 102,
-  "embedded_rows_checked": 244348
+  "embedded_rows_checked": 246123
 }

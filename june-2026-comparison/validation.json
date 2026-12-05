@@ -4,29 +4,24 @@
     {
       "ticker": "SOXL",
       "max_new_combo_contracts": 10.0,
-      "calls_at_assignment_basis": 20,
-      "checked_strike_rungs": 9,
-      "checked_basis_days": 105
+      "calls_at_assignment_basis": 33,
+      "checked_strike_rungs": 11,
+      "checked_basis_days": 111
     },
     {
       "ticker": "TQQQ",
       "max_new_combo_contracts": 10.0,
-      "calls_at_assignment_basis": 40,
-      "checked_strike_rungs": 4,
-      "checked_basis_days": 105
+      "calls_at_assignment_basis": 46,
+      "checked_strike_rungs": 9,
+      "checked_basis_days": 111
     }
   ],
   "fresh_account_start": "2026-06-30",
   "embedded_tables": 6,
-  "embedded_rows": 516,
+  "embedded_rows": 564,
   "assignment_lot_reconciliation": "passed",
-  "browser_checks": {
-    "desktop": "passed",
-    "mobile": "passed",
-    "tables": 6,
-    "chart_hover": "passed",
-    "june_30_filter": "passed",
-    "javascript_errors": []
-  },
-  "monthly_compounding": "passed"
+  "unit_tests_passed": 42,
+  "embedded_tables_checked": 6,
+  "embedded_rows_checked": 564,
+  "end_date": "2026-12-04"
 }

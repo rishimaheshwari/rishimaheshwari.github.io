@@ -33,9 +33,9 @@
     "put_strike_spacing": 0.1
   },
   "source_sha256": {
-    "prices": "758ac71eb69992afd215c90f4e0b9ecc96ab76950160ccb790a7b2fe010a456b",
-    "rates": "22e4a40be4ba15873b459b95af80bb8d3546767421ad6a105302be4326a82b2a",
-    "iv": "8e0a5c2b4b4adde43fd9ad274be0a475a06b2e38da217d6e4dda76ef54e655de"
+    "soxl_prices.csv": "f20e94807eb50e22fd96da3e9b945f6b9dce23380342725432dfc4fc54fb9e85",
+    "dgs1mo.csv": "a60256ec44984334ed2aa3503a6b009a9897ede3271844c84c20984aa593f4c4",
+    "HistoricalIV_SOXL.csv": "3ea36b1f466df86147f731e44ac9d52792bea670640ddfabc029caaa7853fb31"
   },
   "calibration": {
     "coefficients": {
@@ -192,7 +192,7 @@
   },
   "total_runs": 37,
   "central_cohorts": 34,
-  "end_date": "2026-11-25",
+  "end_date": "2026-12-04",
   "starting_dates": [
     {
       "target_date": "2010-03-11",
@@ -400,19 +400,19 @@
     }
   ],
   "iv_coverage": {
-    "source_rows": 4147,
+    "source_rows": 4153,
     "source_start": "2010-04-05",
-    "source_end": "2026-11-25",
-    "latest_iv30_percent": 209.96,
-    "price_days": 4205,
-    "iv_days": 4166,
+    "source_end": "2026-12-04",
+    "latest_iv30_percent": 167.32481093965697,
+    "price_days": 4211,
+    "iv_days": 4172,
     "missing_fallback_days": 17,
     "stale_fallback_days": 22,
     "max_prior_observation_age_days": 36,
     "max_allowed_age_days": 7,
     "annual_percent_to_decimal_divisor": 100,
     "first_iv_pricing_date": "2010-04-06",
-    "latest_pricing_vol_percent": 202.18000000000004,
+    "latest_pricing_vol_percent": 152.16779198592536,
     "latest_pricing_source": "IV30",
     "same_day_iv_not_used": true
   },
@@ -424,5 +424,44 @@
   "prices_are": "Retrospective approximation, not historical executable quotes",
   "sensitivity": "Inception runs only; 0, 0.5, 1, 1.5 times the fitted log-IV adjustment; not confidence intervals",
   "listing_assumption": "Synthetic $0.50 strikes and trading-day expiries, as in prior backtest",
-  "execution": "5% haircut on time value only; intrinsic value retained; $0.65 commission"
+  "execution": "5% haircut on time value only; intrinsic value retained; $0.65 commission",
+  "refresh": {
+    "date": "2026-12-05",
+    "price_source": "User-supplied two-panel price history",
+    "source_sha256": "5aa720a8987e96e80ae1154c630cea6a42ea28284d4f16d43c879e47dbbc718b",
+    "added_price_days": 6,
+    "price_values_changed": 0,
+    "max_historical_price_revision": 0.0,
+    "calibration": "Existing fitted coefficients retained without refitting",
+    "iv": "Updated screenshot readings incorporated; exact prior SOXL CSV preserved; TQQQ daily chart supersedes monthly observations from 2025-12-04; strictly lagged inputs",
+    "source_end": "2026-12-04",
+    "latest_iv_observation": "2026-12-03",
+    "latest_pricing_source": "IV30",
+    "latest_base_volatility": 1.5216779198592536,
+    "rates_source": "https://fred.stlouisfed.org/data/DGS1MO",
+    "rates_latest_observation": "2026-12-03",
+    "chart_iv": {
+      "ticker": "SOXL",
+      "image_sha256": "02993227ab42b35507f7f755943298cc7ac61eaa7bde3325408c1839b660f1b8",
+      "observations": 252,
+      "start": "2025-12-04",
+      "end": "2026-12-04",
+      "axes": {
+        "first_x": 129,
+        "last_x": 2299,
+        "zero_y": 599,
+        "top_y": 121,
+        "top_iv_percent": 250
+      },
+      "alignment": "252 equally spaced trading observations; dates matched to supplied prices from December 4, 2025 through December 4, 2026",
+      "method": "Teal pixel centerline, piecewise-linear least squares at daily nodes",
+      "centerline_rmse_pixels": 0.5747527791850373,
+      "limitation": "Approximate readings from a screenshot, not downloaded daily IV. Observation dates inferred from chart labels and matching trading-day count.",
+      "timing": "Strictly earlier observations only, never same-day or future IV",
+      "overlap_observations": 246,
+      "overlap_median_absolute_error_volatility_points": 0.3289557180392393,
+      "overlap_p95_absolute_error_volatility_points": 1.0106437906331642,
+      "appended_observations": 6
+    }
+  }
 }
